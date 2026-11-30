@@ -4,7 +4,7 @@
       <div class="header-line"></div>
       <h3 class="event-type-title">
         <span class="ornament">✧</span>
-        Lễ Tân Hôn
+        Lễ Vu Quy
         <span class="ornament">✧</span>
       </h3>
       <div class="header-line"></div>

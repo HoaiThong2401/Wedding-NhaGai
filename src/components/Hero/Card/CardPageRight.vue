@@ -63,7 +63,7 @@
           </div>
 
           <div class="wedding-announcement">
-            <span>TRÂN TRỌNG BÁO TIN LỄ TÂN HÔN CỦA HAI CON</span>
+            <span>TRÂN TRỌNG BÁO TIN LỄ VU QUY CỦA HAI CON</span>
           </div>
 
           <!-- Chibi Couple Illustration -->
