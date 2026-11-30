@@ -62,7 +62,7 @@
             <div class="datetime-lead-text">VÀO LÚC</div>
             <div class="datetime-grid-display">
               <div class="time-col">
-                <span class="time-main">11 GIỜ 30</span>
+                <span class="time-main">9 GIỜ 00</span>
               </div>
               <div class="sep-line"></div>
               <div class="day-col">

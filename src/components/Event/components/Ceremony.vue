@@ -15,17 +15,17 @@
         <div class="info-cell">
           <div class="cell-icon">⏰</div>
           <span class="cell-label">THỜI GIAN</span>
-          <p class="cell-primary">09:00 — Thứ Tư</p>
-          <p class="cell-secondary">Ngày 06 / 01 / 2027</p>
-          <span class="cell-lunar">(Tức ngày 29/11 Âm Lịch)</span>
+          <p class="cell-primary">09:00 — Thứ Bảy</p>
+          <p class="cell-secondary">Ngày 02 / 01 / 2027</p>
+          <span class="cell-lunar">(Tức ngày 25/11 Âm Lịch)</span>
         </div>
 
         <div class="info-cell">
           <div class="cell-icon">📍</div>
           <span class="cell-label">ĐỊA ĐIỂM</span>
-          <p class="cell-primary">Tư Gia Nhà Trai</p>
-          <p class="cell-secondary">Tổ 4, Ấp 3, Xã Trung An</p>
-          <span class="cell-lunar">TP. Mỹ Tho, Tỉnh Tiền Giang</span>
+          <p class="cell-primary">Tư Gia</p>
+          <p class="cell-secondary">Lạc Nghiệp, Đơn Dương</p>
+          <span class="cell-lunar">Lâm Đồng</span>
         </div>
       </div>
 

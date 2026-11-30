@@ -23,9 +23,9 @@
         <div class="info-cell">
           <div class="cell-icon">📍</div>
           <span class="cell-label">ĐỊA ĐIỂM</span>
-          <p class="cell-primary">Tư Gia Nhà Trai</p>
-          <p class="cell-secondary">Tổ 4, Ấp 3, Xã Trung An</p>
-          <span class="cell-lunar">TP. Mỹ Tho, Tỉnh Tiền Giang</span>
+          <p class="cell-primary">Tư Gia</p>
+          <p class="cell-secondary">Lạc Nghiệp, Đơn Dương</p>
+          <span class="cell-lunar">Lâm Đồng</span>
         </div>
       </div>
 
@@ -33,7 +33,7 @@
       <div class="action-container">
         <a
           class="btn-open-map"
-          href="https://www.google.com/maps?q=10.371986,106.324576"
+          href="https://maps.app.goo.gl/zBoH1bQ1mVQpnUQ37"
           target="_blank"
           rel="noopener noreferrer"
         >
