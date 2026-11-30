@@ -3,7 +3,7 @@ import vue from '@vitejs/plugin-vue'
 import path from 'path'
 import crypto from 'crypto'
 
-const SITE_URL = 'https://weddingproject-invite.vercel.app'
+const SITE_URL = 'https://wedding-bride-020127.vercel.app'
 const SPREADSHEET_ID = '1FER-AL6e9l0bRSseMdkt_jRU-dLRQaip-fEuupxFYaM'
 const SHEET_NAME = 'Images'
 const META_IMAGE_KEYS = ['thumbnail', 'thumb', 'og_image', 'twitter_image', 'preview', 'groom', 'cover']
