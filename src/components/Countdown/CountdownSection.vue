@@ -78,7 +78,7 @@
 
           <div class="calendar-footer-note">
             <span class="cal-pin-dot">✦</span>
-            <span class="cal-note-text">Hôn lễ cử hành vào <strong>Thứ Tư, ngày 06/01/2027</strong> (29/11 Âm lịch)</span>
+            <span class="cal-note-text">Hôn lễ cử hành vào <strong>Thứ Bảy, ngày 02/01/2027</strong> (25/11 Âm lịch)</span>
             <span class="cal-pin-dot">✦</span>
           </div>
 
@@ -106,7 +106,7 @@
 <script setup>
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 
-const weddingDate = new Date('2027-01-06T11:00:00')
+const weddingDate = new Date('2027-01-02T11:30:00')
 
 // Dữ liệu bảng lịch Tháng 1 / 2027
 // Ngày 01/01/2027 rơi vào Thứ Sáu (index 4 nếu tuần bắt đầu từ T2)
@@ -115,7 +115,7 @@ const calendarDays = [
   null, null, null, null, // 4 ô trống trước Thứ 6 ngày 1
   1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31
 ]
-const specialDay = 6
+const specialDay = 2
 
 const days = ref('00')
 const hours = ref('00')

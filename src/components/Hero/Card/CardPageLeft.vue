@@ -53,8 +53,8 @@
               ĐẾN DỰ BUỔI TIỆC CHUNG VUI CÙNG GIA ĐÌNH CHÚNG TÔI
             </p>
             <p class="invite-msg-venue-intro">TẠI</p>
-            <h2 class="venue-grand-name">Tư Gia Nhà Trai</h2>
-            <p class="venue-detailed-address">Ấp 3, Xã Trung An, TP. Mỹ Tho, Tỉnh Tiền Giang (nay: P. Trung An, Tỉnh Đồng Tháp)</p>
+            <h2 class="venue-grand-name">Nhà Hàng Tiệc Cưới</h2>
+            <p class="venue-detailed-address">Lạc Nghiệp, Đơn Dương, Lâm Đồng</p>
           </div>
 
           <!-- Iconic Date & Time Layout as in Reference Image -->
@@ -62,11 +62,11 @@
             <div class="datetime-lead-text">VÀO LÚC</div>
             <div class="datetime-grid-display">
               <div class="time-col">
-                <span class="time-main">11 GIỜ 00</span>
+                <span class="time-main">11 GIỜ 30</span>
               </div>
               <div class="sep-line"></div>
               <div class="day-col">
-                <span class="day-number">06</span>
+                <span class="day-number">02</span>
                 <span class="year-label">NĂM 2027</span>
               </div>
               <div class="sep-line"></div>
@@ -75,7 +75,7 @@
               </div>
             </div>
             <div class="lunar-date-sub">
-              Nhằm ngày 29 tháng 11 năm Bính Ngọ
+              Nhằm ngày 25 tháng 11 năm Bính Ngọ
             </div>
           </div>
 

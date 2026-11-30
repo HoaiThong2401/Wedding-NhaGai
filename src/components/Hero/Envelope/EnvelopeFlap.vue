@@ -21,7 +21,7 @@
         </div>
         <div class="flap-invitation-title">WEDDING INVITATION</div>
         <div class="flap-couple-names">Hoàng Thiện <span>❦</span> Phan Linh</div>
-        <div class="flap-wedding-date">✦ 06 . 01 . 2027 ✦</div>
+        <div class="flap-wedding-date">✦ 02 . 01 . 2027 ✦</div>
       </div>
     </div>
 

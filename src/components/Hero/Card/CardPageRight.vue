@@ -98,29 +98,29 @@
           </div>
 
           <div class="ceremony-schedule-card">
-            <h4 class="ceremony-title">HÔN LỄ ĐƯỢC CỬ HÀNH TẠI TƯ GIA NHÀ TRAI</h4>
+            <h4 class="ceremony-title">HÔN LỄ ĐƯỢC CỬ HÀNH TẠI TƯ GIA NHÀ GÁI</h4>
             <div class="gold-separator"></div>
 
             <div class="schedule-content-layout">
               <div class="schedule-info">
                 <div class="solar-time">
-                  VÀO LÚC <strong>11:00 — THỨ TƯ</strong>
-                  <div class="date-large">06 . 01 . 2027</div>
+                  VÀO LÚC <strong>11:30 — THỨ BẢY</strong>
+                  <div class="date-large">02 . 01 . 2027</div>
                 </div>
 
                 <div class="lunar-time">
-                  (Nhằm ngày 29 tháng 11 năm Bính Ngọ)
+                  (Nhằm ngày 25 tháng 11 năm Bính Ngọ)
                 </div>
 
                 <div class="venue-address">
                   <span class="pin-icon">📍</span>
-                  Phường Trung An, Tỉnh Đồng Tháp
+                  Lạc Nghiệp, Đơn Dương, Lâm Đồng
                 </div>
               </div>
 
               <div class="schedule-direction-wrap">
-                <a
-                  href="https://maps.app.goo.gl/yAcU4wFFd8jT2qM46"
+                <a  
+                  href="https://maps.app.goo.gl/zBoH1bQ1mVQpnUQ37"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn-mini-direction"

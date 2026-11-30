@@ -59,7 +59,7 @@
           </div>
 
           <div class="wedding-date-tag">
-            <span class="date-text">06 . 01 . 2027</span>
+            <span class="date-text">02 . 01 . 2027</span>
           </div>
 
           <p class="save-the-date">SAVE OUR SPECIAL DAY</p>
