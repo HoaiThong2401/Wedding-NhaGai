@@ -96,7 +96,7 @@
               @click.stop
             >
               <span class="direction-compass">🧭</span>
-              <span class="direction-text">Chỉ Đường Nhà Hàng</span>
+              <span class="direction-text">Nhà Hàng</span>
               <span class="direction-arrow">↗</span>
             </a>
           </div>
