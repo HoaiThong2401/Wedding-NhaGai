@@ -106,7 +106,7 @@
 <script setup>
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 
-const weddingDate = new Date('2027-01-02T11:30:00')
+const weddingDate = new Date('2027-01-02T09:00:00')
 
 // Dữ liệu bảng lịch Tháng 1 / 2027
 // Ngày 01/01/2027 rơi vào Thứ Sáu (index 4 nếu tuần bắt đầu từ T2)
