@@ -29,6 +29,34 @@
           </div>
 
           <div class="duo-content-grid">
+            <!-- PHẦN CÔ DÂU -->
+            <div class="couple-side bride-side">
+              <div class="avatar-halo-wrap">
+                <div class="avatar-ring">
+                  <img :src="getImage('bride', '/images/avatar_nu.jpg')" alt="Cô dâu Phan Linh" class="couple-avatar" />
+                </div>
+                <div class="role-ribbon bride-ribbon">CÔ DÂU</div>
+              </div>
+
+              <h3 class="couple-name">Phan Linh</h3>
+
+              <div class="quote-bubble">
+                <span class="quote-icon">“</span>
+                <p>Hạnh phúc giản đơn là mỗi sớm mai thức dậy luôn có anh kề bên đồng hành.</p>
+                <span class="quote-icon">”</span>
+              </div>
+            </div>
+
+            <div class="center-union">
+              <div class="union-line top"></div>
+              <div class="union-rings">
+                <span class="ring ring-gold ring-1"></span>
+                <span class="ring ring-gold ring-2"></span>
+                <span class="union-heart">♥</span>
+              </div>
+              <div class="union-line bottom"></div>
+            </div>
+
             <!-- PHẦN CHÚ RỂ -->
             <div class="couple-side groom-side">
               <div class="avatar-halo-wrap">
@@ -47,33 +75,6 @@
               </div>
             </div>
 
-            <div class="center-union">
-              <div class="union-line top"></div>
-              <div class="union-rings">
-                <span class="ring ring-gold ring-1"></span>
-                <span class="ring ring-gold ring-2"></span>
-                <span class="union-heart">♥</span>
-              </div>
-              <div class="union-line bottom"></div>
-            </div>
-
-            <!-- PHẦN CÔ DÂU -->
-            <div class="couple-side bride-side">
-              <div class="avatar-halo-wrap">
-                <div class="avatar-ring">
-                  <img :src="getImage('bride', '/images/avatar_nu.jpg')" alt="Cô dâu Phan Linh" class="couple-avatar" />
-                </div>
-                <div class="role-ribbon bride-ribbon">CÔ DÂU</div>
-              </div>
-
-              <h3 class="couple-name">Phan Linh</h3>
-
-              <div class="quote-bubble">
-                <span class="quote-icon">“</span>
-                <p>Hạnh phúc giản đơn là mỗi sớm mai thức dậy luôn có anh kề bên đồng hành.</p>
-                <span class="quote-icon">”</span>
-              </div>
-            </div>
           </div>
 
         </div>

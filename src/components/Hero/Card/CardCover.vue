@@ -51,7 +51,7 @@
           </div>
 
           <div class="cover-names-wrap">
-            <h1 class="cover-couple-names">Hoàng Thiện <span>&</span> Phan Linh</h1>
+            <h1 class="cover-couple-names"> Phan Linh <span>&</span> Hoàng Thiện</h1>
           </div>
 
           <div class="cover-tagline-wrap">

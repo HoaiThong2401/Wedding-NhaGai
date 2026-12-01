@@ -79,8 +79,8 @@
 
           <div class="couple-highlight-box">
             <div class="couple-person">
-              <h3 class="name-display">Hoàng Thiện</h3>
-              <span class="rank-title">Trưởng Nam</span>
+              <h3 class="name-display">Phan Linh</h3>
+              <span class="rank-title">Út Nữ</span>
             </div>
 
             <div class="rings-union">
@@ -93,9 +93,10 @@
             </div>
 
             <div class="couple-person">
-              <h3 class="name-display">Phan Linh</h3>
-              <span class="rank-title">Út Nữ</span>
+              <h3 class="name-display">Hoàng Thiện</h3>
+              <span class="rank-title">Trưởng Nam</span>
             </div>
+
           </div>
 
           <div class="ceremony-schedule-card">

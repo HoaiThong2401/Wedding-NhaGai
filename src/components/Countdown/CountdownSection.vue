@@ -152,7 +152,7 @@ const updateCountdown = () => {
 }
 
 const googleCalendarUrl = computed(() => {
-  const title = encodeURIComponent('💍 Lễ Cưới: Hoàng Thiện & Phan Linh')
+  const title = encodeURIComponent('💍 Lễ Cưới: Phan Linh & Hoàng Thiện')
   const details = encodeURIComponent('Trân trọng kính mời bạn đến tham dự lễ vu quy của chúng mình tại Lạc Nghiệp, Đơn Dương, Lâm Đồng!')
   const location = encodeURIComponent('Lạc Nghiệp, Đơn Dương, Lâm Đồng')
   const start = '20270106T040000Z' // UTC time
