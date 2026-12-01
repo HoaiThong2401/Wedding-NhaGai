@@ -3,6 +3,8 @@
     <!-- Khung viền ngoài màu đỏ đô đồng bộ 100% kích thước với bìa trái -->
     <div class="page-outer-red-frame">
       <div class="page-inner-cream-card">
+        <div class="inner-gold-hairline"></div>
+        <div class="card-watermark" aria-hidden="true">囍</div>
 
         <!-- Hồi văn triện góc truyền thống màu vàng gold -->
         <div class="fret-corner tl">
@@ -40,7 +42,9 @@
         <!-- Nội dung tiệc cưới tại nhà hàng -->
         <div class="right-banquet-content">
           <div class="symbol-double-happiness-red">
-            <span class="symbol-char">囍</span>
+            <div class="symbol-medallion-light">
+              <span class="symbol-char">囍</span>
+            </div>
           </div>
 
           <div class="invitation-header-tag">
@@ -51,19 +55,21 @@
             <p class="invite-msg-lead">
               ĐẾN DỰ BỮA TIỆC THÂN MẬT CHUNG VUI CÙNG GIA ĐÌNH CHÚNG TÔI
             </p>
-            <p class="invite-msg-venue-intro">TẠI</p>
+            <div class="venue-pill-divider">
+              <span class="v-line"></span>
+              <span class="invite-msg-venue-intro">TẠI</span>
+              <span class="v-line"></span>
+            </div>
             <h2 class="venue-grand-name">Nhà Hàng Tiệc Cưới</h2>
-            <h2 class="venue-grand-name">Thuần Hiền</h2>
-            
             <p class="venue-detailed-address">
               <span class="pin-icon">📍</span>
               Lạc Nghiệp, Đơn Dương, Lâm Đồng
             </p>
           </div>
 
-          <!-- Khung thời gian khai tiệc -->
+          <!-- Khung thời gian khai tiệc hoàng gia -->
           <div class="wedding-datetime-box">
-            <div class="datetime-lead-text">TIỆC MỪNG KHAI TIỆC VÀO LÚC</div>
+            <div class="datetime-lead-badge">TIỆC MỪNG KHAI TIỆC VÀO LÚC</div>
             <div class="datetime-grid-display">
               <div class="time-col">
                 <span class="time-main">11 GIỜ 30</span>
@@ -96,7 +102,7 @@
               @click.stop
             >
               <span class="direction-compass">🧭</span>
-              <span class="direction-text">Nhà Hàng</span>
+              <span class="direction-text">Chỉ Đường Nhà Hàng</span>
               <span class="direction-arrow">↗</span>
             </a>
           </div>
@@ -105,7 +111,7 @@
           <div class="invitation-footer-courtesy">
             <p class="courtesy-p1">Sự hiện diện của Quý vị là niềm vinh hạnh cho gia đình chúng tôi.</p>
             <p class="courtesy-p2">Rất hân hạnh được đón tiếp!</p>
-            <p class="courtesy-sign">Kính mời</p>
+            <p class="courtesy-sign">✦ Kính mời ✦</p>
           </div>
         </div>
 
@@ -142,8 +148,8 @@
 .page-inner-cream-card {
   width: 100%;
   height: 100%;
-  background: radial-gradient(circle at center, #ffffff 0%, #fefcf7 60%, #fdf5ea 100%);
-  border: 1px solid rgba(200, 165, 92, 0.7);
+  background: radial-gradient(circle at 50% 30%, #ffffff 0%, #fdf8ef 58%, #f6ebd9 100%);
+  border: 1.5px solid rgba(208, 170, 94, 0.85);
   box-sizing: border-box;
   position: relative;
   overflow: hidden;
@@ -151,8 +157,34 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  box-shadow: inset 0 0 35px rgba(200, 165, 92, 0.08);
+  box-shadow:
+    inset 0 0 42px rgba(200, 165, 92, 0.14),
+    0 2px 10px rgba(45, 8, 14, 0.2);
   border-radius: 7px;
+}
+
+.inner-gold-hairline {
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(208, 170, 94, 0.35);
+  border-radius: 5px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.card-watermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-serif);
+  font-size: 210px;
+  font-weight: 700;
+  color: rgba(143, 46, 54, 0.038);
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+  line-height: 1;
 }
 
 /* Fret Corners */
@@ -174,8 +206,8 @@
   position: absolute;
   pointer-events: none;
   z-index: 3;
-  width: 110px;
-  height: 110px;
+  width: 112px;
+  height: 112px;
   object-fit: contain;
   mix-blend-mode: multiply;
   opacity: 0.85;
@@ -199,17 +231,30 @@
   padding: 4px 6px;
 }
 
-/* Red Double Happiness Symbol */
+/* Red Double Happiness Medallion */
 .symbol-double-happiness-red {
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-top: 2px;
+}
+
+.symbol-medallion-light {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff 0%, #fbf0da 100%);
+  border: 1.5px solid #d4af37;
+  box-shadow:
+    0 4px 12px rgba(140, 24, 34, 0.12),
+    inset 0 0 0 3px rgba(255, 255, 255, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .symbol-char {
   font-family: var(--font-serif);
-  font-size: 36px;
+  font-size: 28px;
   font-weight: 700;
   line-height: 1;
   color: #8c1822;
@@ -217,17 +262,17 @@
 }
 
 .invitation-header-tag {
-  margin: 2px 0 4px;
+  margin: 2px 0;
 }
 
 .txt-invite-badge {
   font-family: var(--font-serif);
   font-size: 13.5px;
-  letter-spacing: 2.8px;
+  letter-spacing: 3px;
   font-weight: 700;
   color: #7a1219;
   text-transform: uppercase;
-  border-bottom: 1px solid #d4af37;
+  border-bottom: 1.5px solid #d4af37;
   padding-bottom: 3px;
   display: inline-block;
 }
@@ -243,32 +288,47 @@
   letter-spacing: 1px;
   font-weight: 600;
   color: #554433;
-  margin: 0 0 3px;
+  margin: 0 0 4px;
   text-transform: uppercase;
   line-height: 1.4;
 }
 
+.venue-pill-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 2px;
+}
+
+.v-line {
+  width: 28px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c8a55c, transparent);
+}
+
 .invite-msg-venue-intro {
   font-size: 10.5px;
-  letter-spacing: 2px;
+  letter-spacing: 2.2px;
   color: #8c765c;
-  margin: 0 0 2px;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .venue-grand-name {
   font-family: var(--font-script);
-  font-size: 36px;
+  font-size: 38px;
   line-height: 1.15;
-  color: #8c1822;
+  background: linear-gradient(135deg, #6e0f17 0%, #9b1d28 50%, #7a1219 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
   font-weight: normal;
   margin: 1px 0 3px;
-  text-shadow: 0 1px 3px rgba(140, 24, 34, 0.12);
+  filter: drop-shadow(0 1px 2px rgba(140, 24, 34, 0.15));
 }
 
 .venue-detailed-address {
   font-size: 12px;
-  color: #5f5040;
+  color: #4e3f32;
   line-height: 1.4;
   margin: 0 auto;
   max-width: 92%;
@@ -279,22 +339,31 @@
   color: #a23946;
 }
 
-/* Date and Time Box */
+/* Luxury Royal Date and Time Card */
 .wedding-datetime-box {
-  background: rgba(200, 165, 92, 0.07);
-  border-top: 1px solid rgba(200, 165, 92, 0.5);
-  border-bottom: 1px solid rgba(200, 165, 92, 0.5);
-  padding: 8px 10px;
+  background: linear-gradient(180deg, #ffffff 0%, #fdf8ee 100%);
+  border: 1.5px solid rgba(208, 170, 94, 0.72);
+  border-radius: 12px;
+  padding: 10px 12px 9px;
   margin: 4px 0;
+  box-shadow:
+    0 8px 22px rgba(74, 59, 47, 0.09),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
 
-.datetime-lead-text {
+.datetime-lead-badge {
+  display: inline-block;
   font-family: var(--font-serif);
   font-size: 10px;
-  letter-spacing: 1.8px;
-  font-weight: 600;
-  color: #7a1219;
-  margin-bottom: 4px;
+  letter-spacing: 1.4px;
+  font-weight: 700;
+  color: #fff7e2;
+  background: linear-gradient(135deg, #8c1822 0%, #a52431 100%);
+  border: 1px solid rgba(240, 210, 138, 0.65);
+  padding: 2.5px 14px;
+  border-radius: 999px;
+  margin-bottom: 7px;
+  box-shadow: 0 3px 8px rgba(140, 24, 34, 0.2);
 }
 
 .datetime-grid-display {
@@ -314,16 +383,16 @@
 
 .time-main, .month-main {
   font-family: var(--font-serif);
-  font-size: 13px;
+  font-size: 13.5px;
   font-weight: 700;
-  color: #554433;
+  color: #4b3928;
   letter-spacing: 0.8px;
 }
 
 .weekday-sub {
   font-family: var(--font-serif);
   font-size: 9.5px;
-  letter-spacing: 1px;
+  letter-spacing: 1.2px;
   color: #8c765c;
   font-weight: 600;
   margin-top: 2px;
@@ -331,30 +400,31 @@
 
 .sep-line {
   width: 1px;
-  height: 36px;
-  background: #c8a55c;
+  height: 38px;
+  background: linear-gradient(to bottom, transparent, #c8a55c, transparent);
 }
 
 .day-col {
   display: flex;
   flex-direction: column;
   align-items: center;
-  min-width: 58px;
+  min-width: 62px;
 }
 
 .day-number {
   font-family: var(--font-serif);
-  font-size: 32px;
+  font-size: 36px;
   font-weight: 700;
   line-height: 1;
   color: #8c1822;
   letter-spacing: 1px;
+  text-shadow: 0 2px 6px rgba(140, 24, 34, 0.14);
 }
 
 .year-label {
   font-family: var(--font-serif);
   font-size: 9.5px;
-  letter-spacing: 1.5px;
+  letter-spacing: 1.6px;
   color: #8c765c;
   font-weight: 600;
   margin-top: 2px;
@@ -363,8 +433,8 @@
 .lunar-date-sub {
   font-size: 11px;
   font-style: italic;
-  color: #7e6f5f;
-  margin-top: 4px;
+  color: #7a6a58;
+  margin-top: 5px;
 }
 
 /* Direction Button */
@@ -378,24 +448,24 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 5px 14px;
-  background: linear-gradient(135deg, #ffffff 0%, #faf3e6 100%);
+  padding: 6px 16px;
+  background: linear-gradient(135deg, #ffffff 0%, #faf0dc 100%);
   border: 1.5px solid #c8a55c;
   border-radius: 50px;
   color: #8f2e36;
   text-decoration: none;
-  box-shadow: 0 3px 10px rgba(200, 165, 92, 0.2);
+  box-shadow: 0 4px 14px rgba(200, 165, 92, 0.25);
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   cursor: pointer;
   white-space: nowrap;
 }
 
 .btn-mini-direction:hover {
-  background: linear-gradient(135deg, #8f2e36 0%, #a23946 100%);
+  background: linear-gradient(135deg, #8f2e36 0%, #a52431 100%);
   border-color: #8f2e36;
   color: #ffffff;
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(143, 46, 54, 0.35);
+  box-shadow: 0 6px 18px rgba(143, 46, 54, 0.38);
 }
 
 .direction-compass {
@@ -451,7 +521,7 @@
   font-family: var(--font-serif);
   font-size: 12.5px;
   font-weight: 700;
-  letter-spacing: 1px;
+  letter-spacing: 1.5px;
   color: #8c1822;
   margin: 0;
 }
@@ -506,8 +576,13 @@
     height: 78px;
   }
 
+  .symbol-medallion-light {
+    width: 40px;
+    height: 40px;
+  }
+
   .symbol-char {
-    font-size: 30px;
+    font-size: 22px;
   }
 
   .txt-invite-badge {
@@ -528,7 +603,7 @@
   }
 
   .day-number {
-    font-size: 28px;
+    font-size: 30px;
   }
 
   .time-main, .month-main {
